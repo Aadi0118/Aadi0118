@@ -1,9 +1,7 @@
-
-Conversation with Gemini
 <div align="center">
 
 
-# Hello Dude How its going👋, I'm Aditya Kumar Sinha
+# Hello Dude How its going👋, I'm Aditya Kumar Sinha but you can call me AADI
 
 ### 👨‍💻 Passionate Developer | Tech Enthusiast | Lifelong Learner
 
