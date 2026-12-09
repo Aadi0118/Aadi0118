@@ -1,78 +1,70 @@
 <div align="center">
-  
-  # Hello Dude How its going👋, I'm Aditya Kumar Sinha
-  ### 👨‍💻 Passionate Developer | Tech Enthusiast | Lifelong Learner
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/aditya-kumar-sinha-the-best-coder-ig/) 
-  [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/SinhaAditya0110) 
-  [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:sinhaaditya0110@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://adityakscodes.vercel.app)
-  
-  <!-- Profile Views Counter (FIXED COLOR) -->
-  [![](https://komarev.com/ghpvc/?username=Aadi0118&style=flat-square&color=58A6FF)](https://github.com/Aadi0118)
+
+  # Hey there, I'm Aditya Kumar Sinha 👋
+  ### `Full-Stack Developer` · `Java & React` · `Cybersecurity & IoT Explorer`
+
+  <br/>
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-kumar-sinha-the-best-coder-ig/)
+  [![X](https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SinhaAditya0110)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=firefox&logoColor=58A6FF)](https://adityakscodes.vercel.app)
+  [![Email](https://img.shields.io/badge/Email-1F242D?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:sinhaaditya0110@gmail.com)
+
+  <br/>
+
+  [![Profile Views](https://komarev.com/ghpvc/?username=Aadi0118&style=flat-square&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/Aadi0118)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ⚡ About Me
 
-- 🔭 I’m currently working on https://shree-restaurant-seven.vercel.app/
-- 🌱 I’m currently learning Cybersecurity
-- 💬 Ask me about Java, React, Full-Stack Development, Cybersecurity stuff, Science and Rockets, Python, Games and IoT
-- ⚡ Fun fact: I love optimizing code while listening to game and EDM soundtracks
-
----
-
-## 💻 Tech Stack & Skills
-
-### 🌐 Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🖥️ Frontend & UI
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white)
-
-### ⚙️ Backend, Databases & Servers
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-
-### 🛠️ Tools, Cloud & DevOps
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-
-### 🤖 Data, IoT & Design
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-### 🎮 Platforms & Interests
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black)
+- 🔭 **Building:** [Shree Restaurant](https://shree-restaurant-seven.vercel.app/) — crafting responsive full-stack web experiences
+- 🛡️ **Leveling up in:** Cybersecurity fundamentals, secure systems, and defensive engineering
+- 💬 **Let’s talk about:** Java, React, Full-Stack Architecture, Cybersecurity, Python, Games, IoT, Science & Rockets
+- 🎧 **In the zone:** Tuning performance and clean code over game & EDM soundtracks
 
 ---
 
-## 📊 GitHub Analytics & Repository Management
+## 🛠️ Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=58A6FF) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=79C0FF) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=58A6FF) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=79C0FF) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=58A6FF) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=79C0FF) |
+| **Frontend & UI** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-161B22?style=flat-square&logo=react&logoColor=79C0FF) ![Redux](https://img.shields.io/badge/Redux-161B22?style=flat-square&logo=redux&logoColor=58A6FF) ![React Router](https://img.shields.io/badge/React%20Router-161B22?style=flat-square&logo=reactrouter&logoColor=79C0FF) ![React Query](https://img.shields.io/badge/TanStack%20Query-161B22?style=flat-square&logo=reactquery&logoColor=58A6FF) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=79C0FF) ![Three.js](https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-161B22?style=flat-square&logo=openjdk&logoColor=79C0FF) |
+| **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=58A6FF) ![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-161B22?style=flat-square&logo=spring&logoColor=79C0FF) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=58A6FF) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=79C0FF) ![Socket.io](https://img.shields.io/badge/Socket.io-161B22?style=flat-square&logo=socketdotio&logoColor=white) ![Apache](https://img.shields.io/badge/Apache-161B22?style=flat-square&logo=apache&logoColor=79C0FF) ![Tomcat](https://img.shields.io/badge/Tomcat-161B22?style=flat-square&logo=apachetomcat&logoColor=58A6FF) |
+| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=58A6FF) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=79C0FF) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=58A6FF) ![Maven](https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=79C0FF) ![npm](https://img.shields.io/badge/npm-161B22?style=flat-square&logo=npm&logoColor=58A6FF) ![Yarn](https://img.shields.io/badge/Yarn-161B22?style=flat-square&logo=yarn&logoColor=79C0FF) |
+| **Data, IoT & UI** | ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=58A6FF) ![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=79C0FF) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-161B22?style=flat-square&logo=raspberrypi&logoColor=58A6FF) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-161B22?style=flat-square&logo=homeassistant&logoColor=79C0FF) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=58A6FF) ![Canva](https://img.shields.io/badge/Canva-161B22?style=flat-square&logo=canva&logoColor=79C0FF) |
+| **Gaming & Gear** | ![Steam](https://img.shields.io/badge/Steam-161B22?style=flat-square&logo=steam&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA-161B22?style=flat-square&logo=nvidia&logoColor=58A6FF) ![Epic Games](https://img.shields.io/badge/Epic%20Games-161B22?style=flat-square&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/Riot%20Games-161B22?style=flat-square&logo=riotgames&logoColor=79C0FF) ![EA](https://img.shields.io/badge/EA-161B22?style=flat-square&logo=ea&logoColor=58A6FF) ![Ubisoft](https://img.shields.io/badge/Ubisoft-161B22?style=flat-square&logo=ubisoft&logoColor=79C0FF) |
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  
-  <!-- Commit Activity Graph (Added Cache-Busting &v=1) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aadi0118&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&v=1" alt="Aditya's GitHub Activity Graph" width="100%" />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aadi0118&bg_color=0D1117&color=58A6FF&line=58A6FF&point=79C0FF&area=true&area_color=58A6FF&hide_border=true&v=2" alt="Aditya's Contribution Graph" width="100%" />
 
   <br/><br/>
 
-  <!-- Top Languages & Overall Stats -->
-  <img src="https://github-readme-stats.shion.dev/api?username=Aadi0118&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Aditya's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Aadi0118&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Aditya's Top Languages" width="48%" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Aadi0118&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true&include_all_commits=true&count_private=true&v=2" alt="Aditya's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Aadi0118&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true&include_all_commits=true&count_private=true&layout=compact&v=2" alt="Aditya's Top Languages" width="48%" />
 
   <br/><br/>
-  
-  <!-- Streak Stats (Added Cache-Busting &v=1) -->
-  <img src="https://streak-stats.demolab.com/?user=Aadi0118&theme=dark&hide_border=true&v=1" alt="Aditya's Streak Stats" width="100%" />
-  
+
+  <img src="https://streak-stats.demolab.com/?user=Aadi0118&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&sideNums=C9D1D9&currStreakNum=FFFFFF&dates=8B949E&hide_border=true&v=2" alt="Aditya's Streak Stats" width="100%" />
+
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Trophies
 
 <div align="center">
-  <!-- Trophies (Added Cache-Busting &v=1) -->
-  <img src="https://github-profile-trophy.vercel.app/?username=Aadi0118&theme=radical&no-frame=true&no-bg=true&margin-w=4&v=1" alt="Aditya's Trophies" width="100%" />
+
+  <img src="https://github-profile-trophy.vercel.app/?username=Aadi0118&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=6&v=2" alt="Aditya's GitHub Trophies" width="100%" />
+
 </div>
 
 ---
@@ -80,10 +72,11 @@
 ## 📡 Latest Activity
 
 <!-- BLOG-POST-LIST:START -->
-* Setting up automated workflows... (Check back soon!)
+- ⚡ Automating fresh updates & project logs — stay tuned!
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
+
 <div align="center">
-  <i>Proudly created with passion 💻</i>
+  <sub>Built with focus, curiosity, and late-night soundtracks · <b>Aditya Kumar Sinha</b></sub>
 </div>
